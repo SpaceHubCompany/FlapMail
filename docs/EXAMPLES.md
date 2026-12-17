@@ -27,7 +27,7 @@ Every form example validates the email field before sending.
 ## Endpoint used by all examples
 
 ```text
-https://app.flapmail.net/api/submit.php
+https://apps.flapmail.net/api/submit.php
 ```
 
 ## Common payload fields

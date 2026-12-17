@@ -3,7 +3,7 @@
 Community node for sending messages through FlapMail.
 
 ## Credentials
-- Base URL: `https://app.flapmail.net`
+- Base URL: `https://apps.flapmail.net`
 - Endpoint Path: `/api/submit.php`
 - Token: your FlapMail token
 

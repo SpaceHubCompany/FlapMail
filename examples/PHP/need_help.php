@@ -4,7 +4,7 @@ $error = '';
 function isValidEmail($email) { return filter_var($email, FILTER_VALIDATE_EMAIL) !== false; }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $endpoint = 'https://app.flapmail.net/api/submit.php';
+    $endpoint = 'https://apps.flapmail.net/api/submit.php';
     // Gere uma chave Token e coloque aqui
     $token = 'ms_replace_with_your_token';
     $email = trim($_POST['email'] ?? '');

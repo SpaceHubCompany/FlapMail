@@ -8,7 +8,7 @@ These prompts are designed for ChatGPT, OpenAI-based builders, Gemini, Grok, Cla
 Create a modern responsive landing page in English with a contact form.
 Use FlapMail to send the form data by email.
 Validate the email before submit.
-Send a POST request to https://app.flapmail.net/api/submit.php.
+Send a POST request to https://apps.flapmail.net/api/submit.php.
 Store the FlapMail token in a constant with a comment saying where the user must replace it.
 ```
 

@@ -13,7 +13,7 @@ import java.util.Map;
 public class RequestQuote {
     // Gere uma chave Token e coloque aqui
     private static final String FLAPMAIL_TOKEN = "ms_replace_with_your_token";
-    private static final String ENDPOINT = "https://app.flapmail.net/api/submit.php";
+    private static final String ENDPOINT = "https://apps.flapmail.net/api/submit.php";
 
     private static boolean isValidEmail(String email) {
         return email != null && email.matches("^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$");

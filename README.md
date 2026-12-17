@@ -83,7 +83,7 @@ FlapMail/
 Use the FlapMail submit endpoint in your examples and apps:
 
 ```text
-https://app.flapmail.net/api/submit.php
+https://apps.flapmail.net/api/submit.php
 ```
 
 ## Request basics
@@ -108,7 +108,7 @@ Minimum fields:
 Create a responsive contact page in English and connect the submit action to FlapMail.
 Use token-based delivery.
 Validate the email before submit.
-Send the payload to https://app.flapmail.net/api/submit.php.
+Send the payload to https://apps.flapmail.net/api/submit.php.
 Keep the token in a clearly marked constant.
 ```
 

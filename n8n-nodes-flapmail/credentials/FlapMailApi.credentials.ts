@@ -9,7 +9,7 @@ export class FlapMailApi implements ICredentialType {
 			displayName: 'Base URL',
 			name: 'baseUrl',
 			type: 'string',
-			default: 'https://app.flapmail.net',
+			default: 'https://apps.flapmail.net',
 			required: true,
 		},
 		{

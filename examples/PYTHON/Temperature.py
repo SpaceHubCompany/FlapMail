@@ -6,7 +6,7 @@ import mimetypes
 import os
 import random
 
-ENDPOINT = 'https://app.flapmail.net/api/submit.php'
+ENDPOINT = 'https://apps.flapmail.net/api/submit.php'
 # Gere uma chave Token e coloque aqui
 FLAPMAIL_TOKEN = 'ms_replace_with_your_token'
 
@@ -17,7 +17,7 @@ def is_valid_email(email: str) -> bool:
 token = FLAPMAIL_TOKEN.strip()
 if not token or token == 'ms_replace_with_your_token':
     raise SystemExit('A token is required.')
-ENDPOINT = 'https://app.flapmail.net/api/submit.php'
+ENDPOINT = 'https://apps.flapmail.net/api/submit.php'
 celsius = round(random.uniform(16.0, 34.0), 1)
 fahrenheit = round((celsius * 9 / 5) + 32, 1)
 payload = {

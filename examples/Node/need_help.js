@@ -3,7 +3,7 @@ const querystring = require('querystring');
 const fs = require('fs');
 const path = require('path');
 
-const FLAPMAIL_ENDPOINT_HOST = 'app.flapmail.net';
+const FLAPMAIL_ENDPOINT_HOST = 'apps.flapmail.net';
 const FLAPMAIL_ENDPOINT_PATH = '/api/submit.php';
 // Gere uma chave Token e coloque aqui
 const FLAPMAIL_TOKEN = 'ms_replace_with_your_token';

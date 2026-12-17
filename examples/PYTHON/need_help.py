@@ -6,7 +6,7 @@ import mimetypes
 import os
 import random
 
-ENDPOINT = 'https://app.flapmail.net/api/submit.php'
+ENDPOINT = 'https://apps.flapmail.net/api/submit.php'
 # Gere uma chave Token e coloque aqui
 FLAPMAIL_TOKEN = 'ms_replace_with_your_token'
 
